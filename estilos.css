@@ -1,0 +1,289 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+body {
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center;     /* Centrado vertical */
+    flex-direction: column;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    position: relative; /* Necesario para los pseudo-elementos de fondo */
+}
+
+
+.presupuesto-fondo::before {
+    content: ""; /* Necesario para que el pseudo-elemento se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('imagenes/presupuesto.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5; /* Transparencia de la imagen (ajusta este valor entre 0 y 1) */
+    z-index: -1; /* Coloca el pseudo-elemento detrás del contenido */
+}
+
+.estadisticos-fondo::before {
+    content: ""; /* Necesario para que el pseudo-elemento se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('imagenes/estadisticos.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5; /* Transparencia de la imagen (ajusta este valor entre 0 y 1) */
+    z-index: -1; /* Coloca el pseudo-elemento detrás del contenido */
+}
+
+.estacion-fondo::before {
+    content: ""; /* Necesario para que el pseudo-elemento se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('imagenes/estaciones.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5; /* Transparencia de la imagen (ajusta este valor entre 0 y 1) */
+    z-index: -1; /* Coloca el pseudo-elemento detrás del contenido */
+}
+
+.potencias-fondo::before {
+    content: ""; /* Necesario para que el pseudo-elemento se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('imagenes/potencias.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5; /* Transparencia de la imagen (ajusta este valor entre 0 y 1) */
+    z-index: -1; /* Coloca el pseudo-elemento detrás del contenido */
+}
+
+.ventas-fondo::before {
+    content: ""; /* Necesario para que el pseudo-elemento se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('imagenes/ventas.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5; /* Transparencia de la imagen (ajusta este valor entre 0 y 1) */
+    z-index: -1; /* Coloca el pseudo-elemento detrás del contenido */
+}
+
+.index-fondo::before {
+    content: ""; /* Necesario para que el pseudo-elemento se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('imagenes/menu.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5; /* Transparencia de la imagen (ajusta este valor entre 0 y 1) */
+    z-index: -1; /* Coloca el pseudo-elemento detrás del contenido */
+}
+
+.positivos-fondo::before {
+    content: ""; /* Necesario para que el pseudo-elemento se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('imagenes/positivos.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5; /* Transparencia de la imagen (ajusta este valor entre 0 y 1) */
+    z-index: -1; /* Coloca el pseudo-elemento detrás del contenido */
+}
+
+.suma1-fondo::before {
+    content: ""; /* Necesario para que el pseudo-elemento se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('imagenes/suma1.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5; /* Transparencia de la imagen (ajusta este valor entre 0 y 1) */
+    z-index: -1; /* Coloca el pseudo-elemento detrás del contenido */
+}
+
+.parimpar-fondo::before {
+    content: ""; /* Necesario para que el pseudo-elemento se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('imagenes/parimpar.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5; /* Transparencia de la imagen (ajusta este valor entre 0 y 1) */
+    z-index: -1; /* Coloca el pseudo-elemento detrás del contenido */
+}
+
+.multiplos4-fondo::before {
+    content: ""; /* Necesario para que el pseudo-elemento se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('imagenes/4.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5; /* Transparencia de la imagen (ajusta este valor entre 0 y 1) */
+    z-index: -1; /* Coloca el pseudo-elemento detrás del contenido */
+}
+
+.edades-fondo::before {
+    content: ""; /* Necesario para que el pseudo-elemento se muestre */
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('imagenes/edades.jpg') no-repeat center center fixed;
+    background-size: cover;
+    opacity: 0.5; /* Transparencia de la imagen (ajusta este valor entre 0 y 1) */
+    z-index: -1; /* Coloca el pseudo-elemento detrás del contenido */
+}
+
+.contenedor {
+    text-align: center;
+    padding: 40px 30px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    max-width: 500px;
+    width: 90%;
+}
+
+h1 {
+    color: #0d47a1;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.boton {
+    background: #1976d2;
+    color: white;
+    padding: 20px 35px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: 0.3s;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+
+
+.boton:hover {
+    background: #0d47a1;
+    transform: scale(1.05);
+}
+
+form {
+    margin-top: 25px;
+    font-weight: bold;
+    margin-bottom: 50px;
+    justify-content: flex-start; /* Cambiar a center si quieres centrar verticalmente también */
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+}
+
+input, select {
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1.05em;
+}
+
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding:0px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    ;
+}
+
+    table {
+        margin: 0 auto 40px auto;
+        border-collapse: collapse;
+        width: 80%;
+        background: white;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    th, td {
+        padding: 14px 18px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+    }
+
+    th {
+        background: #0d47a1;
+        color: white;
+    }
+
+    tr:nth-child(even) {
+        background: #f3e5f5;
+    }
+
+    #grafica {
+        margin-bottom: 30px; /* Añadimos más espacio entre la gráfica y el botón */
+    }
+
+    li {
+            font-weight: bold;
+            margin-bottom: 10px;
+            list-style-type: none;
+    }
+
+
+/* Títulos centrados */
+h2, h3, h4 {
+    text-align: center;
+}
+
+
+/* Inputs en línea o en columna */
+.inputs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+
+/* Resultados centrados y con estilo */
+.resultado {
+    text-align: center;
+    padding: 40px 30px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    max-width: 500px;
+    width: 90%;
+    margin: 0 auto 30px auto;
+}
